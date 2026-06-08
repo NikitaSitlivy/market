@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Task - Online Courses</title>
+    <link rel="stylesheet" href="src/styles/styles.css" />
+    <script src="src/scripts/main.js" defer></script>
+  </head>
+  <body>
+    <main class="courses" aria-labelledby="courses-title">
+      <img class="courses__decor courses__decor--dots" src="src/images/dots.svg" alt="" aria-hidden="true" />
+      <span class="courses__decor courses__decor--left" aria-hidden="true"></span>
+      <span class="courses__decor courses__decor--right" aria-hidden="true"></span>
+
+      <header class="courses__header">
+        <p class="courses__eyebrow">Enjoy your studying!</p>
+        <h1 class="courses__title" id="courses-title">Our online courses</h1>
+      </header>
+
+      <section class="courses__toolbar" aria-label="Course filters and search">
+        <div class="courses__filters" data-filters></div>
+
+        <label class="courses__search">
+          <span class="courses__search-label">Search course</span>
+          <input
+            class="courses__search-input"
+            type="search"
+            name="search"
+            placeholder="Search course..."
+            autocomplete="off"
+            data-search
+          />
+          <svg class="courses__search-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M7.25 12.5a5.25 5.25 0 1 1 0-10.5 5.25 5.25 0 0 1 0 10.5Zm0-1.25a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm4.42-.46 2.52 2.52-.88.88-2.52-2.52.88-.88Z" />
+          </svg>
+        </label>
+      </section>
+
+      <section class="courses__grid" aria-live="polite" data-grid></section>
+
+      <p class="courses__empty" hidden data-empty>No courses found</p>
+
+      <button class="courses__load" type="button" data-load-more>
+        <img class="courses__load-icon" src="src/images/loading.svg" alt="" aria-hidden="true" />
+        <span class="courses__load-text" data-load-more-text>Load more</span>
+      </button>
+    </main>
+  </body>
+</html>

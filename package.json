@@ -1,0 +1,13 @@
+{
+  "name": "test-task-courses",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "sass": "sass src/styles/styles.scss src/styles/styles.css --watch",
+    "build": "sass src/styles/styles.scss src/styles/styles.css --style=expanded"
+  },
+  "devDependencies": {
+    "sass": "^1.89.1"
+  }
+}
